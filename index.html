@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Consumo de Água - Projeto Agrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Consumo Consciente: Calculadora de Água</h1>
+        <p>Descubra o seu consumo diário e aprenda a economizar!</p>
+    </header>
+
+    <main>
+        <section class="calculadora-container">
+            <h2>Simulador de Consumo</h2>
+            <form id="formulario-agua">
+                <div class="grupo-input">
+                    <label for="banho">Tempo de banho diário (em minutos):</label>
+                    <input type="number" id="banho" min="0" required placeholder="Ex: 10">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="torneira">Tempo com a torneira aberta (escovando dentes/louça em minutos):</label>
+                    <input type="number" id="torneira" min="0" required placeholder="Ex: 5">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="descarga">Quantas vezes aciona a descarga por dia?</label>
+                    <input type="number" id="descarga" min="0" required placeholder="Ex: 4">
+                </div>
+
+                <button type="submit" id="btn-calcular">Calcular Consumo</button>
+            </form>
+        </section>
+
+        <section id="resultado" class="resultado-container ocultar">
+            <h2>Seu Resultado</h2>
+            <p id="consumo-total">Seu consumo estimado é de: <strong>0 litros/dia</strong>.</p>
+            <div id="dica-economia" class="alerta"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Tag: #agrinho</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
